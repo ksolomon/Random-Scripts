@@ -27,3 +27,7 @@ A collection of random scripts I use on various platforms.
 ### Windows
 
 * `reset-mounts.bat` - Reset network drive mounts on workstation
+
+### Other Stuff
+
+* `CommaFeed daily.dev Sharing` - Scripts (Greasemonkey userscript and settings custom) for [https://github.com/Athou/commafeed](CommaFeed) to share links to [https://daily.dev](https://daily.dev)

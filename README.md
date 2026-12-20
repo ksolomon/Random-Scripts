@@ -33,6 +33,7 @@ A collection of random scripts I use on various platforms.
 ### Other Stuff
 
 - CommaFeed daily.dev Sharing - Scripts for [https://github.com/Athou/commafeed](CommaFeed) to share links to [https://daily.dev](https://daily.dev)
+  - See the [README](<Other Stuff/CommaFeed daily.dev Sharing/README.md>) for details.
   - `commafeed-dailydev.custom.js` - CommaFeed Settings custom script to automate sharing links from CommaFeed to daily.dev
   - `commafeed-dailydev.user.js` - Greasemonkey userscript to automate sharing links from CommaFeed to daily.dev
 
